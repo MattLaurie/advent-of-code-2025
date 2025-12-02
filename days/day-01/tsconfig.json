@@ -1,0 +1,9 @@
+{
+  "extends": "@blaaah/typescript-config/compiled-package.json",
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@blaaah/typescript-config",
+  "private": true,
+  "files": [
+    "*.json"
+  ]
+}

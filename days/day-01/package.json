@@ -1,0 +1,20 @@
+{
+  "name": "@blaaah/day-01",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/blaaah.ts",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "@blaaah/prettier-config": "workspace:",
+    "@blaaah/typescript-config": "workspace:",
+    "@jest/globals": "^30.2.0",
+    "@types/node": "catalog:",
+    "jest": "catalog:",
+    "ts-jest": "^29.4.6",
+    "ts-node": "^10.9.2"
+  },
+  "prettier": "@blaaah/prettier-config"
+}

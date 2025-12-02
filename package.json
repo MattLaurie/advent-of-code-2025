@@ -1,0 +1,18 @@
+{
+  "name": "adevent-of-code-2025",
+  "scripts": {
+    "build": "turbo run build --graph",
+    "clean": "git clean -xdf node_modules",
+    "clean:workspaces": "turbo run clean",
+    "format": "turbo run format --continue -- --cache --cache-location .cache/.prettiercache",
+    "lint": "turbo run lint --continue -- --cache --cache-location .cache/.eslintcache",
+    "typecheck": "turbo run typecheck",
+    "dev": "turbo watch dev --continue"
+  },
+  "packageManager": "pnpm@10.20.0",
+  "devDependencies": {
+    "@blaaah/prettier-config": "workspace:",
+    "turbo": "^2.6.0"
+  },
+  "prettier": "@blaaah/prettier-config"
+}
